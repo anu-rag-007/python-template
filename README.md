@@ -2,9 +2,7 @@
 
 A starter layout for small Python projects. Click **Use this template** on GitHub to begin a new project with the same structure.
 
-## Setup
-
-### Cloning the repo
+## Cloning the repo
 https:
 ```
 git clone https://github.com/your-github-account/repo-name.git
@@ -13,6 +11,8 @@ ssh:
 ```
 git clone git@github.com:your-github-account/repo-name.git
 ```
+
+## Setup
 
 Windows (PowerShell):
 
