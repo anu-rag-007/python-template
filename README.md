@@ -5,10 +5,12 @@ A starter layout for small Python projects. Click **Use this template** on GitHu
 ## Setup
 
 ### Cloning the repo
-```https
+https:
+```
 git clone https://github.com/your-github-account/repo-name.git
 ```
-```ssh
+ssh:
+```
 git clone git@github.com:your-github-account/repo-name.git
 ```
 
